@@ -1,279 +1,180 @@
-<h1 align="center">Hi 👋, I'm Abdulhannan Dheriwala</h1>
+<div align="center">
 
-<h3 align="center">
-Full Stack Developer • AI Product Builder • MERN Stack • Competitive Programmer
-</h3>
+# Hey, I'm Abdul Hannan Dheriwala 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=2500&color=0E75B6&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;AI+%26+RAG+Applications;LocalShop+AI+Builder" alt="Typing animation"/>
-</p>
+### Software Engineer · Full-Stack & Backend Developer · AI Product Builder
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdulHannan22&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=820&lines=Building+real-world+software+products;React+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;RAG+%7C+LLM+Integrations+%7C+AI+Engineering;Problem+solving%2C+one+commit+at+a+time" alt="Animated developer introduction" />
 
----
+<br />
 
-# 💫 About Me
+<a href="https://www.linkedin.com/in/abdulhannan-dheriwala-205506274"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:abdulhannandheriwala@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://leetcode.com/u/abd_hannan/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
-🎓 B.Tech in Information Technology at **Parul University**
+<br />
 
-🏆 **Department Rank 1 (5th Semester)**
+<img src="https://komarev.com/ghpvc/?username=abdulHannan22&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile view counter" />
 
-💻 Passionate about building scalable web apps, AI-powered products, and strong backend systems.
-
-🤖 Currently focused on building intelligent, product-driven solutions like **LocalShop AI** — a next-gen local shopping assistant with AI-enhanced discovery and conversation.
-
-📈 Solved **1000+ DSA Problems**
-- LeetCode **600+**
-- GeeksforGeeks **160+**
-- CodeChef **100+**
-
-🌱 Currently learning
-
-- System Design
-- Advanced Backend Development
-- AI Engineering
-- LLM Product Building
-- Cloud Deployment
-
-📫 Reach me at
-
-**abdulhannandheriwala@gmail.com**
+</div>
 
 ---
 
-# 🚀 Tech Stack
+## ⚡ At a glance
 
-### Languages
+```text
+📍 Vadodara, Gujarat, India
+🎓 B.Tech, Information Technology | Parul University | Class of 2027
+🏆 1st rank in 5th semester | CGPA: 8.62/10
+🧩 1,000+ DSA problems solved
+🌱 Open-source contributor | GSSoC
+🎯 Interests: Software Engineering · Backend · Full Stack · Applied AI
+```
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,typescript,html,css,sql" />
-</p>
+I like building **useful products end to end**: from responsive interfaces and reliable REST APIs to database design, background processing, secure multi-tenant workflows, and LLM-powered experiences.
 
-### Frontend
+> **Engineering approach:** Build the smallest reliable solution, validate inputs, keep humans in control of important actions, and make failures observable.
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,vite,tailwind,bootstrap" />
-</p>
+## 🧰 My toolkit
 
-### Backend
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgresql,redis" />
-</p>
+**Languages & frontend**
 
-**Also Experienced In**
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,html,css,tailwind,vite&perline=10" alt="Languages and frontend" />
 
-- JWT Authentication
-- Passport.js
-- REST APIs
-- MVC Architecture
-- Mongoose ODM
-- PostgreSQL
-- Redis
-- FastAPI
-- Next.js
-- TypeScript
-- AI Product Architecture
+**Backend, data & tools**
 
-### AI / ML
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,redis,git,github,docker,postman&perline=10" alt="Backend, databases and tools" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,openai" />
-</p>
+**Deployment and exploring**
 
-- LangChain
-- OpenAI API
-- Google Gemini API
-- FAISS
-- RAG Pipelines
-- LLM-powered Search
-- Streamlit
-- AI Chat Interfaces
-- Vector Databases
+<img src="https://skillicons.dev/icons?i=vercel,aws,nextjs,fastapi&perline=8" alt="Deployment and technologies being explored" />
 
-### Tools
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,docker,mongodb" />
-</p>
+| Domain | Technologies and concepts |
+|:--|:--|
+| **Frontend** | React, TypeScript, JavaScript, Tailwind CSS, responsive UI, state management |
+| **Backend** | Node.js, Express, REST APIs, JWT, authentication/authorization, background jobs |
+| **Data** | PostgreSQL, MongoDB, Prisma, Mongoose, SQL, tenant-aware data access |
+| **Applied AI** | Gemini API, LLM integration, RAG, LangChain, FAISS, intent extraction, prompt engineering |
+| **Tools & platform** | Git, GitHub, Postman, Redis/BullMQ workflows, Docker fundamentals, Vercel, Render, AWS fundamentals |
+| **Currently strengthening** | Advanced backend engineering, system design, Next.js, cloud and AI agents |
 
----
+## 🚀 Selected projects
 
-# ⭐ Featured Projects
+### 🛒 [LocalShop-AI — AI commerce for neighborhood retailers](https://github.com/abdulHannan22/LocalShop-AI)
 
-## 🤖 LocalShop AI
+**React · TypeScript · Node.js · PostgreSQL · Prisma · Gemini · Razorpay (test mode)**
 
-**Next.js • FastAPI • TypeScript • PostgreSQL • AI Search**
+A multi-tenant commerce platform where customers describe what they need in natural language and discover **real, in-stock products** from merchant catalogs.
 
-### Highlights
+- Built merchant and customer experiences with store-scoped catalog, inventory, orders and dashboards.
+- Combined **structured AI intent** with backend-controlled product ranking, rather than letting an LLM execute arbitrary database operations.
+- Added role-based access controls, tenant isolation, order workflows and confirmation-gated **test-mode** checkout.
 
-- AI-powered local shopping assistant
-- Smart product discovery and recommendation engine
-- Context-aware AI-based search and conversational UX
-- Local marketplace experience optimized for discovery
-- Scalable backend architecture for real-world usage
-- Modern full-stack product flow
+**Focus:** Multi-tenant architecture · AI safety boundaries · Data integrity
 
-### Project Status
+### 📬 [HireTrack 4.0 — Job search, tracking & recruiter outreach](https://github.com/abdulHannan22/HireTrack)
 
-- Built as a portfolio-grade AI product concept
-- Focused on practical local commerce and intelligent search
+**React · Node.js · Express · MongoDB · JWT · Redis/BullMQ · Gemini**
 
----
+A job application workspace that connects a Kanban pipeline with job discovery, outreach and candidate-controlled application workflows.
 
-## 🚀 HireTrack — Job Application Tracker
+- Built interactive **drag-and-drop boards**, optimistic updates, activity history and analytics.
+- Extended the product with company-list imports, supported job-board scanning, fit comparisons and recruiter-outreach workflows.
+- Designed the process so **users review and approve applications**; discovery itself does not submit them automatically.
 
-**MERN Stack • JWT • Recharts**
+**Focus:** Product workflows · Background processing · Authentication · Reliability
 
-### Features
+### 🧠 [Multi-PDF Q&A — Retrieval-augmented document assistant](https://github.com/abdulHannan22/MultiPDF_QA)
 
-- Drag-and-drop Kanban board
-- JWT Authentication
-- Activity Timeline
-- Analytics Dashboard
-- Optimistic UI Updates
-- Audit Logging
-- Responsive UI
+**Python · Streamlit · LangChain · FAISS · Gemini API**
 
-🔗 **GitHub:** https://github.com/abdulHannan22/HireTrack
+- Built a multi-document question-answering experience using document parsing, embeddings and vector retrieval.
+- Explored context-grounded responses and testing for ambiguous or adversarial questions.
 
-🌐 **Live Demo:** https://hire-track-frontend.vercel.app/
+**Focus:** RAG pipelines · Semantic retrieval · LLM integration
 
----
+### ⏱️ [ReachInbox — Email job scheduler](https://github.com/abdulHannan22/ReachInbox-Email-Job-Scheduler)
 
-## 🤖 Multi-PDF Q&A Chatbot
+**Node.js · PostgreSQL · Prisma · Redis · BullMQ · Next.js**
 
-**Python • Gemini API • LangChain • FAISS • Streamlit**
+- Built scheduled email jobs with persistent queue state and worker-based processing.
+- Included rate limits, concurrency controls and restart-resilient delivery workflows.
 
-### Features
+**Focus:** Queues · Scheduling · Worker design
 
-- Upload multiple PDFs
-- Semantic Search
-- FAISS Vector Database
-- RAG Pipeline
-- Hallucination Reduction
-- Source-Grounded Responses
+### 🗳️ [Feature Request & Public Roadmap Portal](https://github.com/abdulHannan22/Feature-Request-Public-Roadmap-Portal)
 
-🔗 GitHub:
-https://github.com/abdulHannan22/MultiPDF_QA
+**React · Node.js · Express · MongoDB · JWT**
 
----
+- Feature requests, threaded discussion, public roadmap and admin moderation.
+- Atomic upvotes with MongoDB operators and optimistic UI with rollback.
 
-## 🏡 Smart-Stay
+**Focus:** Concurrent updates · Full-stack state management
 
-**MERN Stack • Passport.js • Cloudinary • Mapbox**
+### 📦 [Mini ERP + CRM](https://github.com/abdulHannan22/Mini-CRM-ERP)
 
-### Features
+**React · TypeScript · Express · PostgreSQL · Prisma**
 
-- Property Listings
-- Authentication
-- Image Upload
-- Interactive Maps
-- Reviews & Ratings
-- Authorization Middleware
-- Secure CRUD Operations
+- Customer management, inventory, challans and dashboard analytics.
+- API-driven frontend and database-backed business workflows.
 
-🔗 GitHub
+**Focus:** Business software · Data modeling
 
-https://github.com/abdulHannan22/Smart-Stay
+<details>
+<summary><b>More projects & experiments</b></summary>
+<br />
 
----
+- [Second Brain](https://github.com/abdulHannan22/Second-Brain) — Personal content organizer with React, TypeScript, Express and MongoDB.
+- [Smart-Stay](https://github.com/abdulHannan22/Smart-Stay) — Property listings, authentication, uploads and maps.
+- [Apple Support AI Agent Pipeline](https://github.com/abdulHannan22/Apple-Support-AI-Agent-Pipeline) — Experiment in support-intent classification, retrieval and escalation evaluation.
 
-# 🧠 Current Focus
+</details>
 
-- Building AI-first user experiences
-- Combining LLMs with real product workflows
-- Improving system design and scalable architecture
-- Shipping practical, real-world full-stack ideas
+## 🧩 Competitive programming & open source
 
----
+<div align="center">
 
-# 📊 Competitive Programming
+<a href="https://leetcode.com/u/abd_hannan/"><img src="https://img.shields.io/badge/1%2C000%2B-DSA%20problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="Over 1000 DSA problems solved" /></a>
+<a href="https://www.geeksforgeeks.org/profile/abdulhannanbncs"><img src="https://img.shields.io/badge/GeeksforGeeks-Coding%20profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile" /></a>
+<a href="https://www.codechef.com/users/chef_abdul_123"><img src="https://img.shields.io/badge/CodeChef-Coding%20profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile" /></a>
 
-<p align="center">
+</div>
 
-<a href="https://leetcode.com/u/abd_hannan/">
-<img src="https://img.shields.io/badge/LeetCode-600+-orange?style=for-the-badge&logo=leetcode"/>
-</a>
+I practice DSA primarily in **C++** and enjoy translating algorithmic thinking into dependable application code. I've also contributed through **GirlScript Summer of Code (GSSoC)**, including work on [EaseMotion CSS](https://github.com/abdulHannan22/EaseMotion-css).
 
-<a href="https://www.geeksforgeeks.org/profile/abdulhannanbncs">
-<img src="https://img.shields.io/badge/GeeksforGeeks-160+-green?style=for-the-badge&logo=geeksforgeeks"/>
-</a>
+## 📊 GitHub activity
 
-<a href="https://www.codechef.com/users/chef_abdul_123">
-<img src="https://img.shields.io/badge/CodeChef-100+-brown?style=for-the-badge&logo=codechef"/>
-</a>
+<div align="center">
 
-<a href="https://codeforces.com/">
-<img src="https://img.shields.io/badge/Codeforces-Active-blue?style=for-the-badge"/>
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=abdulHannan22&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulHannan22&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used GitHub languages" />
 
-</p>
+<br />
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulHannan22&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
 
-# 📈 GitHub Stats
+</div>
 
-<p align="center">
+<sub>Third-party stats widgets depend on their public services and may occasionally be unavailable.</sub>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdulHannan22&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulHannan22&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdulHannan22&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📉 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulHannan22&theme=tokyo-night&hide_border=true&radius=16"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abdulHannan22&theme=tokyonight&no-frame=true&margin-w=10"/>
-
-</p>
-
----
-
-# 📜 Certifications
+## 📜 Learning & credentials
 
 - Cisco Networking Academy — Networking Basics
-- Anthropic — Claude Code In Action
+- Anthropic — Claude Code in Action
 - HackerRank — Problem Solving (Basic)
 
----
+## 🤝 Let's connect
 
-# 🤝 Connect With Me
+I'm interested in **software engineering, backend/full-stack development, and applied AI**. If you're building something useful—or have an idea worth prototyping—I'd be happy to connect.
 
-<p align="left">
+<div align="center">
 
-<a href="https://www.linkedin.com/in/abdulhannan-dheriwala-205506274">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+**[LinkedIn](https://www.linkedin.com/in/abdulhannan-dheriwala-205506274) · [Email](mailto:abdulhannandheriwala@gmail.com) · [GitHub](https://github.com/abdulHannan22) · [LeetCode](https://leetcode.com/u/abd_hannan/)**
 
-<a href="mailto:abdulhannandheriwala@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+<sub>Build thoughtfully. Learn continuously. Ship reliably. 🚀</sub>
 
-<a href="https://github.com/abdulHannan22">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
+</div>
