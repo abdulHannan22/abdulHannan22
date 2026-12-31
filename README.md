@@ -1,41 +1,98 @@
 <div align="center">
 
-# Hey, I'm Abdul Hannan Dheriwala 👋
+<img width="100%" alt="Developer profile banner" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:07111F,50:12365A,100:0E7490&text=Abdul%20Hannan%20Dheriwala&fontSize=47&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%7C%20Backend%20%7C%20Applied%20AI&descAlignY=59&descSize=18&descColor=BAE6FD" />
 
-### Software Engineer · Full-Stack & Backend Developer · AI Product Builder
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=820&lines=Building+real-world+software+products;React+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;RAG+%7C+LLM+Integrations+%7C+AI+Engineering;Problem+solving%2C+one+commit+at+a+time" alt="Animated developer introduction" />
-
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2700&pause=850&color=22D3EE&center=true&vCenter=true&width=820&lines=Turning+problems+into+reliable+software;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Building+LLM-powered+and+data-driven+products;Learning%2C+building%2C+shipping" alt="Animated developer introduction"/>
 
 <a href="https://www.linkedin.com/in/abdulhannan-dheriwala-205506274"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:abdulhannandheriwala@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://leetcode.com/u/abd_hannan/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="mailto:abdulhannandheriwala@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://leetcode.com/u/abd_hannan/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-DSA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
-<br />
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=abdulHannan22&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile view counter" />
+<img src="https://komarev.com/ghpvc/?username=abdulHannan22&label=PROFILE+VIEWS&color=0e7490&style=for-the-badge" alt="Profile views" />
 
 </div>
 
----
-
-## ⚡ At a glance
+## 👨‍💻 About me
 
 ```text
-📍 Vadodara, Gujarat, India
-🎓 B.Tech, Information Technology | Parul University | Class of 2027
-🏆 1st rank in 5th semester | CGPA: 8.62/10
-🧩 1,000+ DSA problems solved
-🌱 Open-source contributor | GSSoC
-🎯 Interests: Software Engineering · Backend · Full Stack · Applied AI
+📍 Vadodara, India  ·  🎓 B.Tech IT, Parul University (2027)
+🏆 Semester 5 Rank #1  ·  CGPA 8.62/10  ·  1,000+ DSA problems
+🧩 Software Engineering  ·  Backend & Full Stack  ·  AI integrations
+🌍 Open source: GSSoC contributor
 ```
 
-I like building **useful products end to end**: from responsive interfaces and reliable REST APIs to database design, background processing, secure multi-tenant workflows, and LLM-powered experiences.
+I build products that combine **reliable backend systems**, **clear user experiences** and **practical AI**. I enjoy solving concurrency, data integrity, API design and automation problems—not just creating interfaces.
 
-> **Engineering approach:** Build the smallest reliable solution, validate inputs, keep humans in control of important actions, and make failures observable.
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,100:2563EB&height=3" alt="Section divider" />
+</div>
 
-## 🧰 My toolkit
+## 🚀 Featured projects
+
+> Four projects I would take into a technical interview—each tackles a distinct engineering problem.
+
+<div align="center">
+<a href="https://github.com/abdulHannan22/LocalShop-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abdulHannan22&repo=LocalShop-AI&theme=tokyonight&hide_border=true" alt="LocalShop AI repo card" /></a>
+<a href="https://github.com/abdulHannan22/HireTrack"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abdulHannan22&repo=HireTrack&theme=tokyonight&hide_border=true" alt="HireTrack repo card" /></a>
+<a href="https://github.com/abdulHannan22/SlotSync"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abdulHannan22&repo=SlotSync&theme=tokyonight&hide_border=true" alt="SlotSync repo card" /></a>
+<a href="https://github.com/abdulHannan22/MultiPDF_QA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abdulHannan22&repo=MultiPDF_QA&theme=tokyonight&hide_border=true" alt="MultiPDF QA repo card" /></a>
+</div>
+
+### 🛒 [01 · LocalShop-AI — Agentic commerce for local retailers](https://github.com/abdulHannan22/LocalShop-AI)
+
+`React` `TypeScript` `Node.js` `Neon PostgreSQL` `Prisma` `Gemini API` `Razorpay test mode`
+
+- **LLM-powered shopping:** Gemini extracts structured intent from natural-language requests; a deterministic fallback keeps discovery usable when the model is unavailable.
+- **Trusted product results:** Backend-controlled catalog ranking and inventory filters prevent AI output from inventing products, prices or stock.
+- **Merchant-side analytics:** Dashboards surface **inventory risk, checkout activity, AI discovery sessions, conversion, and unmatched customer demand** based on shopping activity.
+- **Multi-tenant operations:** Isolated merchant storefronts, role-based authorization, catalog/inventory management, order tracking and audit trails.
+- **Checkout controls:** Explicit customer confirmation before Razorpay **test-mode** payment links, with signed webhook verification.
+
+**What it demonstrates:** LLM integration with trusted SQL-backed business workflows, tenant isolation and explainable analytics.
+
+### 📬 [02 · HireTrack 4.0 — Job search & recruitment workflow platform](https://github.com/abdulHannan22/HireTrack)
+
+`React` `Node.js` `Express` `MongoDB` `JWT` `Redis / BullMQ` `Gemini API`
+
+- **Application pipeline:** Drag-and-drop Kanban board, optimistic UI updates, activity history and application-funnel analytics.
+- **Job discovery:** Import company lists from CSV/XLSX or Notion exports and scan supported public career boards, including Greenhouse, Lever and Ashby.
+- **LLM assistance:** Gemini-assisted job fit comparisons, recruiter-email drafting and application-answer generation with human review.
+- **Recruiter outreach:** Gmail connection, contact management, personalized campaigns, approved scheduled delivery, rate limits and reply tracking.
+- **Candidate control:** Discovery and recommendations **never silently submit applications**; browser-assisted steps require user action.
+- **4.0 private beta:** Account-based feature allowances and manually reviewed plan upgrades; no live paid checkout.
+
+**What it demonstrates:** End-to-end product engineering, queue-backed delivery, workflow safety and AI-human collaboration.
+
+### 🗓️ [03 · SlotSync v2.0 — Concurrency-safe reservation engine](https://github.com/abdulHannan22/SlotSync)
+
+`React` `TypeScript` `Express` `PostgreSQL` `Redis` `BullMQ` `Docker` `Gemini optional`
+
+- **Double-booking prevention:** PostgreSQL transactions, row locks, unique constraints and idempotent booking operations.
+- **Waitlist recovery:** Temporary booking holds, expiry jobs and automatic **FIFO waitlist promotion** when a slot is released.
+- **Atomic rescheduling:** Move reservations safely without losing the original booking when the requested destination is occupied.
+- **LLM-powered slot discovery:** Optional Gemini structured intent extraction, schema validation and **parameterized** availability queries; AI never modifies bookings directly.
+- **Business analytics:** Tenant-scoped date-range metrics for booking demand, reserved value, capacity, waitlist recovery and rescheduling.
+- **Event-driven operations:** Transactional outbox, durable staff inbox, audit trails, Redis caching and worker recovery.
+
+**What it demonstrates:** Concurrency correctness, relational design, distributed jobs and transaction-safe workflows.
+
+### 📚 [04 · MultiPDF Q&A — RAG document intelligence](https://github.com/abdulHannan22/MultiPDF_QA)
+
+`Python` `Streamlit` `LangChain` `FAISS` `Gemini` `PyPDF2`
+
+- **Multi-document ingestion:** Extract and chunk text from uploaded PDF documents.
+- **Semantic retrieval:** Create embeddings and index chunks in FAISS for relevant-context search.
+- **LLM integration:** Generate document-aware responses using retrieved passages and Gemini.
+- **Practical interface:** Streamlit upload and conversational question-answering workflow.
+- **Quality focus:** Explore retrieval errors and ambiguous prompts instead of assuming every LLM answer is correct.
+
+**What it demonstrates:** RAG architecture, embeddings, vector retrieval and grounded LLM application design.
+
+---
+
+## 🧰 Tech stack & learning
 
 <div align="center">
 
@@ -62,78 +119,6 @@ I like building **useful products end to end**: from responsive interfaces and r
 | **Tools & platform** | Git, GitHub, Postman, Redis/BullMQ workflows, Docker fundamentals, Vercel, Render, AWS fundamentals |
 | **Currently strengthening** | Advanced backend engineering, system design, Next.js, cloud and AI agents |
 
-## 🚀 Selected projects
-
-### 🛒 [LocalShop-AI — AI commerce for neighborhood retailers](https://github.com/abdulHannan22/LocalShop-AI)
-
-**React · TypeScript · Node.js · PostgreSQL · Prisma · Gemini · Razorpay (test mode)**
-
-A multi-tenant commerce platform where customers describe what they need in natural language and discover **real, in-stock products** from merchant catalogs.
-
-- Built merchant and customer experiences with store-scoped catalog, inventory, orders and dashboards.
-- Combined **structured AI intent** with backend-controlled product ranking, rather than letting an LLM execute arbitrary database operations.
-- Added role-based access controls, tenant isolation, order workflows and confirmation-gated **test-mode** checkout.
-
-**Focus:** Multi-tenant architecture · AI safety boundaries · Data integrity
-
-### 📬 [HireTrack 4.0 — Job search, tracking & recruiter outreach](https://github.com/abdulHannan22/HireTrack)
-
-**React · Node.js · Express · MongoDB · JWT · Redis/BullMQ · Gemini**
-
-A job application workspace that connects a Kanban pipeline with job discovery, outreach and candidate-controlled application workflows.
-
-- Built interactive **drag-and-drop boards**, optimistic updates, activity history and analytics.
-- Extended the product with company-list imports, supported job-board scanning, fit comparisons and recruiter-outreach workflows.
-- Designed the process so **users review and approve applications**; discovery itself does not submit them automatically.
-
-**Focus:** Product workflows · Background processing · Authentication · Reliability
-
-### 🧠 [Multi-PDF Q&A — Retrieval-augmented document assistant](https://github.com/abdulHannan22/MultiPDF_QA)
-
-**Python · Streamlit · LangChain · FAISS · Gemini API**
-
-- Built a multi-document question-answering experience using document parsing, embeddings and vector retrieval.
-- Explored context-grounded responses and testing for ambiguous or adversarial questions.
-
-**Focus:** RAG pipelines · Semantic retrieval · LLM integration
-
-### ⏱️ [ReachInbox — Email job scheduler](https://github.com/abdulHannan22/ReachInbox-Email-Job-Scheduler)
-
-**Node.js · PostgreSQL · Prisma · Redis · BullMQ · Next.js**
-
-- Built scheduled email jobs with persistent queue state and worker-based processing.
-- Included rate limits, concurrency controls and restart-resilient delivery workflows.
-
-**Focus:** Queues · Scheduling · Worker design
-
-### 🗳️ [Feature Request & Public Roadmap Portal](https://github.com/abdulHannan22/Feature-Request-Public-Roadmap-Portal)
-
-**React · Node.js · Express · MongoDB · JWT**
-
-- Feature requests, threaded discussion, public roadmap and admin moderation.
-- Atomic upvotes with MongoDB operators and optimistic UI with rollback.
-
-**Focus:** Concurrent updates · Full-stack state management
-
-### 📦 [Mini ERP + CRM](https://github.com/abdulHannan22/Mini-CRM-ERP)
-
-**React · TypeScript · Express · PostgreSQL · Prisma**
-
-- Customer management, inventory, challans and dashboard analytics.
-- API-driven frontend and database-backed business workflows.
-
-**Focus:** Business software · Data modeling
-
-<details>
-<summary><b>More projects & experiments</b></summary>
-<br />
-
-- [Second Brain](https://github.com/abdulHannan22/Second-Brain) — Personal content organizer with React, TypeScript, Express and MongoDB.
-- [Smart-Stay](https://github.com/abdulHannan22/Smart-Stay) — Property listings, authentication, uploads and maps.
-- [Apple Support AI Agent Pipeline](https://github.com/abdulHannan22/Apple-Support-AI-Agent-Pipeline) — Experiment in support-intent classification, retrieval and escalation evaluation.
-
-</details>
-
 ## 🧩 Competitive programming & open source
 
 <div align="center">
@@ -146,20 +131,40 @@ A job application workspace that connects a Kanban pipeline with job discovery, 
 
 I practice DSA primarily in **C++** and enjoy translating algorithmic thinking into dependable application code. I've also contributed through **GirlScript Summer of Code (GSSoC)**, including work on [EaseMotion CSS](https://github.com/abdulHannan22/EaseMotion-css).
 
-## 📊 GitHub activity
+## 📊 GitHub analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abdulHannan22&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulHannan22&layout=compact&theme=transparent&hide_border=true" height="165" alt="Most used GitHub languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=abdulHannan22&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulHannan22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages" />
 
-<br />
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdulHannan22&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://streak-stats.demolab.com?user=abdulHannan22&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdulHannan22&theme=react-dark&bg_color=0D1117&color=22D3EE&line=38BDF8&point=7DD3FC&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
+<br/>
+
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=abdulHannan22&theme=tokyonight&no-bg=true&no-frame=true&row=1&column=6" alt="GitHub achievement trophies" />
 
 </div>
 
-<sub>Third-party stats widgets depend on their public services and may occasionally be unavailable.</sub>
+## 🐍 Contribution snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulHannan22/abdulHannan22/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdulHannan22/abdulHannan22/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Contribution graph snake animation (generated via GitHub Actions)" src="https://raw.githubusercontent.com/abdulHannan22/abdulHannan22/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+
+<sub>The snake SVGs are generated by a scheduled GitHub Actions workflow. Stats widgets use third-party services and may occasionally be rate-limited.</sub>
+
+---
 
 ## 📜 Learning & credentials
 
@@ -178,3 +183,6 @@ I'm interested in **software engineering, backend/full-stack development, and ap
 <sub>Build thoughtfully. Learn continuously. Ship reliably. 🚀</sub>
 
 </div>
+
+
+<div align="center"><img width="100%" alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:07111F,50:12365A,100:0E7490" /></div>
